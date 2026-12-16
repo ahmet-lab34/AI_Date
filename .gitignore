@@ -119,3 +119,9 @@ InitTestScene*.unity*
 
 # Scene backups made before scene edits
 /SceneBackups/
+
+# LLMUnity build leftovers (a 5 GB model copy and moved libraries). Cleaned up when Unity opens.
+/LLMUnityBuild/
+*.gguf
+*.gguf.meta
+/[Aa]ssets/[Ss]treamingAssets/LLMManager.json*
