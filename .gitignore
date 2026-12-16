@@ -112,3 +112,10 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# LLMUnity engine libraries (several GB, files over GitHub's 100 MB limit). LLMUnity downloads them again.
+/[Aa]ssets/[Ss]treamingAssets/LlamaLib-*/
+/[Aa]ssets/[Ss]treamingAssets/LlamaLib-*.meta
+
+# Scene backups made before scene edits
+/SceneBackups/
